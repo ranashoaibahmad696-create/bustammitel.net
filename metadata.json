@@ -1,0 +1,8 @@
+{
+  "name": "Dental Care Clinic",
+  "description": "Modern, responsive dental clinic website with online booking, doctor profiles, service estimators, gallery, FAQ, and AI dental assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
